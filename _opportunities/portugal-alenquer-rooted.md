@@ -6,7 +6,7 @@ responsible_entity: "AIESEC in Lisboa ISCTE"
 date_start: 2027-01-03
 date_range: "January - December 2027"
 price: "AIESEC program fee applies (excludes flights) - see the aiesec.org page for details"
-image: /assets/images/ogx flyers.JPG
+image: /assets/images/opportunities/portugal-alenquer-rooted.svg
 ---
 ## Rooted – Quinta Pedagógica Alão Radical, Alenquer
 

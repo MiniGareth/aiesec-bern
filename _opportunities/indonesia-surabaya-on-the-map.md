@@ -6,7 +6,7 @@ responsible_entity: "AIESEC in Surabaya"
 date_start: 2026-11-02
 date_range: "November 2026 - February 2027"
 price: "AIESEC program fee applies (excludes flights) - see the aiesec.org page for details"
-image: /assets/images/ogx flyers.JPG
+image: /assets/images/opportunities/indonesia-surabaya-on-the-map.svg
 ---
 ## On The Map – Good News From Indonesia, Surabaya
 

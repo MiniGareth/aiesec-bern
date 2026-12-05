@@ -6,7 +6,7 @@ responsible_entity: "AIESEC in Oradea"
 date_start: 2027-02-01
 date_range: "February - August 2027"
 price: "AIESEC program fee applies (excludes flights) - see the aiesec.org page for details"
-image: /assets/images/ogx flyers.JPG
+image: /assets/images/opportunities/romania-oradea-discover.svg
 ---
 ## Discover – Oradea
 

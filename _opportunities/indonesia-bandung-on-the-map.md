@@ -6,7 +6,7 @@ responsible_entity: "AIESEC in Bandung"
 date_start: 2027-01-04
 date_range: "January - February 2027"
 price: "AIESEC program fee applies (excludes flights) - see the aiesec.org page for details"
-image: /assets/images/ogx flyers.JPG
+image: /assets/images/opportunities/indonesia-bandung-on-the-map.svg
 ---
 ## On The Map – Peuyeum Pak Dadan, Bandung
 

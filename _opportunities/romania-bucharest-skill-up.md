@@ -6,7 +6,7 @@ responsible_entity: "AIESEC in Bucharest"
 date_start: 2027-08-23
 date_range: "August - October 2027"
 price: "AIESEC program fee applies (excludes flights) - see the aiesec.org page for details"
-image: /assets/images/ogx flyers.JPG
+image: /assets/images/opportunities/romania-bucharest-skill-up.svg
 ---
 ## Skill Up! – Bucharest
 

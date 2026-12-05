@@ -6,7 +6,7 @@ responsible_entity: "AIESEC in Surabaya"
 date_start: 2027-01-11
 date_range: "January - August 2027"
 price: "AIESEC program fee applies (excludes flights) - see the aiesec.org page for details"
-image: /assets/images/ogx flyers.JPG
+image: /assets/images/opportunities/indonesia-surabaya-global-classroom-al-muslim.svg
 ---
 ## Global Classroom – Al-Muslim School, Sidoarjo (Surabaya)
 

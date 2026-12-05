@@ -6,7 +6,7 @@ responsible_entity: "AIESEC in Athens"
 date_start: 2026-12-01
 date_range: "December 2026 - March 2027"
 price: "AIESEC program fee applies (excludes flights) - see the aiesec.org page for details"
-image: /assets/images/ogx flyers.JPG
+image: /assets/images/opportunities/greece-kos-global-classroom.svg
 ---
 ## Global Classroom – Svoureneio KDAP, Kos
 

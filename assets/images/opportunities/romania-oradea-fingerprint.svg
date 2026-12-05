@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#C5197D"/>
+  <circle cx="1050" cy="80" r="220" fill="rgba(255,255,255,0.06)"/>
+  <circle cx="120" cy="620" r="260" fill="rgba(255,255,255,0.06)"/>
+  <path d="M600 240 C 510 240, 450 300, 450 355 C 450 415, 515 460, 600 460 C 625 460, 645 445, 645 425 C 645 405, 625 395, 625 375 C 625 360, 640 350, 660 350 C 700 350, 750 330, 750 300 C 750 265, 680 240, 600 240 Z" fill="rgba(255,255,255,0.18)"/><circle cx="540" cy="310" r="16" fill="rgba(255,255,255,0.55)"/><circle cx="600" cy="290" r="16" fill="rgba(255,255,255,0.55)"/><circle cx="660" cy="310" r="16" fill="rgba(255,255,255,0.55)"/>
+  <rect x="90" y="200" width="230" height="230" rx="28" fill="#ffffff"/>
+  <text x="205" y="360" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="bold" fill="#C5197D" text-anchor="middle">4</text>
+  <text x="370" y="235" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="4" fill="rgba(255,255,255,0.85)">SUSTAINABLE DEVELOPMENT GOAL</text>
+  <text x="370" y="285" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#ffffff">Quality Education</text>
+  <line x1="370" y1="330" x2="1110" y2="330" stroke="rgba(255,255,255,0.4)" stroke-width="3"/>
+  <text x="370" y="415" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="bold" fill="#ffffff">Fingerprint</text>
+  <text x="370" y="490" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="bold" fill="rgba(255,255,255,0.92)">Oradea - art workshops</text>
+  <text x="370" y="560" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="rgba(255,255,255,0.85)">Oradea, Romania</text>
+  <text x="1110" y="630" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="rgba(255,255,255,0.7)" text-anchor="end">AIESEC in Bern - Outgoing Exchange</text>
+</svg>

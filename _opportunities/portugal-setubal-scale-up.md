@@ -6,7 +6,7 @@ responsible_entity: "AIESEC in Lisboa Centro"
 date_start: 2027-03-15
 date_range: "March - April 2027"
 price: "AIESEC program fee applies (excludes flights) - see the aiesec.org page for details"
-image: /assets/images/ogx flyers.JPG
+image: /assets/images/opportunities/portugal-setubal-scale-up.svg
 ---
 ## Scale Up! – Akademia dos Portais, Setúbal
 

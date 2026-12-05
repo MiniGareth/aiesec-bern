@@ -6,7 +6,7 @@ responsible_entity: "AIESEC in UoM (Thessaloniki)"
 date_start: 2027-04-01
 date_range: "April 2027"
 price: "AIESEC program fee applies (excludes flights) - see the aiesec.org page for details"
-image: /assets/images/ogx flyers.JPG
+image: /assets/images/opportunities/greece-thessaloniki-global-classroom-ksefteri.svg
 ---
 ## Global Classroom – Ksefteri Language School, Thessaloniki
 
