@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#A21942"/>
+  <circle cx="1050" cy="80" r="220" fill="rgba(255,255,255,0.06)"/>
+  <circle cx="120" cy="620" r="260" fill="rgba(255,255,255,0.06)"/>
+  <path d="M600 235 C 545 235, 505 275, 505 325 C 505 395, 600 465, 600 465 C 600 465, 695 395, 695 325 C 695 275, 655 235, 600 235 Z" fill="rgba(255,255,255,0.18)"/><circle cx="600" cy="325" r="38" fill="rgba(255,255,255,0.55)"/>
+  <rect x="90" y="200" width="230" height="230" rx="28" fill="#ffffff"/>
+  <text x="205" y="360" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="bold" fill="#A21942" text-anchor="middle">8</text>
+  <text x="370" y="235" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="4" fill="rgba(255,255,255,0.85)">SUSTAINABLE DEVELOPMENT GOAL</text>
+  <text x="370" y="285" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#ffffff">Decent Work and Economic Growth</text>
+  <line x1="370" y1="330" x2="1110" y2="330" stroke="rgba(255,255,255,0.4)" stroke-width="3"/>
+  <text x="370" y="415" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="bold" fill="#ffffff">On The Map</text>
+  <text x="370" y="490" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="bold" fill="rgba(255,255,255,0.92)">Peuyeum Pak Dadan, Bandung</text>
+  <text x="370" y="560" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="rgba(255,255,255,0.85)">Bandung, Indonesia</text>
+  <text x="1110" y="630" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="rgba(255,255,255,0.7)" text-anchor="end">AIESEC in Bern - Outgoing Exchange</text>
+</svg>

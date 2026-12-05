@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#19486A"/>
+  <circle cx="1050" cy="80" r="220" fill="rgba(255,255,255,0.06)"/>
+  <circle cx="120" cy="620" r="260" fill="rgba(255,255,255,0.06)"/>
+  <rect x="495" y="390" width="50" height="75" fill="rgba(255,255,255,0.18)"/><rect x="575" y="350" width="50" height="115" fill="rgba(255,255,255,0.30)"/><rect x="655" y="300" width="50" height="165" fill="rgba(255,255,255,0.45)"/><path d="M500 360 L 570 320 L 630 280 L 700 235" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="10" stroke-linecap="round"/><path d="M672 232 L 704 230 L 700 262 Z" fill="rgba(255,255,255,0.75)"/>
+  <rect x="90" y="200" width="230" height="230" rx="28" fill="#ffffff"/>
+  <text x="205" y="360" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="bold" fill="#19486A" text-anchor="middle">17</text>
+  <text x="370" y="235" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="4" fill="rgba(255,255,255,0.85)">SUSTAINABLE DEVELOPMENT GOAL</text>
+  <text x="370" y="285" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#ffffff">Partnerships for the Goals</text>
+  <line x1="370" y1="330" x2="1110" y2="330" stroke="rgba(255,255,255,0.4)" stroke-width="3"/>
+  <text x="370" y="415" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="bold" fill="#ffffff">Scale Up!</text>
+  <text x="370" y="490" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="bold" fill="rgba(255,255,255,0.92)">Quinta Alão Radical, Alenquer (marketing)</text>
+  <text x="370" y="560" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="rgba(255,255,255,0.85)">Alenquer, Portugal</text>
+  <text x="1110" y="630" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="rgba(255,255,255,0.7)" text-anchor="end">AIESEC in Bern - Outgoing Exchange</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#A21942"/>
+  <circle cx="1050" cy="80" r="220" fill="rgba(255,255,255,0.06)"/>
+  <circle cx="120" cy="620" r="260" fill="rgba(255,255,255,0.06)"/>
+  <rect x="480" y="300" width="240" height="150" rx="18" fill="rgba(255,255,255,0.18)"/><path d="M555 300 L 555 275 C 555 262, 565 252, 578 252 L 622 252 C 635 252, 645 262, 645 275 L 645 300" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="12"/><line x1="480" y1="350" x2="720" y2="350" stroke="rgba(255,255,255,0.55)" stroke-width="10"/>
+  <rect x="90" y="200" width="230" height="230" rx="28" fill="#ffffff"/>
+  <text x="205" y="360" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="bold" fill="#A21942" text-anchor="middle">8</text>
+  <text x="370" y="235" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="4" fill="rgba(255,255,255,0.85)">SUSTAINABLE DEVELOPMENT GOAL</text>
+  <text x="370" y="285" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#ffffff">Decent Work and Economic Growth</text>
+  <line x1="370" y1="330" x2="1110" y2="330" stroke="rgba(255,255,255,0.4)" stroke-width="3"/>
+  <text x="370" y="415" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="bold" fill="#ffffff">Skill Up!</text>
+  <text x="370" y="490" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="bold" fill="rgba(255,255,255,0.92)">Airlangga University - Social &amp; Political Sciences</text>
+  <text x="370" y="560" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="rgba(255,255,255,0.85)">Surabaya, Indonesia</text>
+  <text x="1110" y="630" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="rgba(255,255,255,0.7)" text-anchor="end">AIESEC in Bern - Outgoing Exchange</text>
+</svg>
