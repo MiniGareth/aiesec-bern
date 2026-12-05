@@ -1,5 +1,3 @@
-Hello World
-
 # AIESEC in Bern - Website (Jekyll)
 
 ## What this is
