@@ -6,7 +6,7 @@ responsible_entity: "AIESEC in Athens"
 date_start: 2027-06-01
 date_range: "June - August 2027"
 price: "AIESEC program fee applies (excludes flights) - see the aiesec.org page for details"
-image: /assets/images/opportunities/greece-athens-heartbeat.svg
+image: /assets/images/opportunities/greece-athens-heartbeat.jpg
 ---
 ## Heartbeat – Athens (community health outreach)
 

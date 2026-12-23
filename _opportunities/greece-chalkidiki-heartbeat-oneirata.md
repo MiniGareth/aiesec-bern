@@ -6,7 +6,7 @@ responsible_entity: "AIESEC in UoM (Thessaloniki)"
 date_start: 2027-06-28
 date_range: "June - September 2027"
 price: "AIESEC program fee applies (excludes flights) - see the aiesec.org page for details"
-image: /assets/images/opportunities/greece-chalkidiki-heartbeat-oneirata.svg
+image: /assets/images/opportunities/greece-chalkidiki-heartbeat-oneirata.jpg
 ---
 ## Heartbeat – Oneirata Camp, Chalkidiki (camp nurse support)
 

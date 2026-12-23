@@ -6,7 +6,7 @@ responsible_entity: "AIESEC in Waszawie (Warsaw)"
 date_start: 2027-02-28
 date_range: "February - March 2027"
 price: "AIESEC program fee applies (excludes flights) - see the aiesec.org page for details"
-image: /assets/images/opportunities/poland-warsaw-global-classroom.svg
+image: /assets/images/opportunities/poland-warsaw-global-classroom.jpg
 ---
 ## Global Classroom – Warsaw (Zespół Szkół)
 

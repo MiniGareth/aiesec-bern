@@ -6,7 +6,7 @@ responsible_entity: "AIESEC in Lisboa ISCTE"
 date_start: 2027-03-08
 date_range: "March - April 2027"
 price: "AIESEC program fee applies (excludes flights) - see the aiesec.org page for details"
-image: /assets/images/opportunities/portugal-sao-vicente-fingerprint.svg
+image: /assets/images/opportunities/portugal-sao-vicente-fingerprint.jpg
 ---
 ## Fingerprint – Campo de Férias de Verão CSR, São Vicente (Madeira)
 
