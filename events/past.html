@@ -6,7 +6,7 @@ permalink: /events/past/
 ---
 <article class="page events-list-page container">
   <h1>Past Events</h1>
-  <p class="hint">Events are sorted automatically based on your device's date.</p>
+  <p class="hint">Events are sorted automatically based on date.</p>
   <div class="event-list" id="pastEventsList">
     {% for event in site.events %}
     <div class="event-row" data-date="{{ event.date | date: "%Y-%m-%d" }}" data-url="{{ event.url | relative_url }}">

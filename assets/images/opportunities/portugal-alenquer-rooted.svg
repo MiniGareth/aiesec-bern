@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#56C02B"/>
+  <circle cx="1050" cy="80" r="220" fill="rgba(255,255,255,0.06)"/>
+  <circle cx="120" cy="620" r="260" fill="rgba(255,255,255,0.06)"/>
+  <path d="M600 465 C 600 380, 610 300, 700 240 C 705 330, 680 420, 600 465 Z" fill="rgba(255,255,255,0.18)"/><path d="M600 465 C 590 400, 560 350, 500 320 C 510 390, 545 440, 600 465 Z" fill="rgba(255,255,255,0.30)"/><line x1="600" y1="465" x2="600" y2="480" stroke="rgba(255,255,255,0.55)" stroke-width="10"/>
+  <rect x="90" y="200" width="230" height="230" rx="28" fill="#ffffff"/>
+  <text x="205" y="360" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="bold" fill="#56C02B" text-anchor="middle">15</text>
+  <text x="370" y="235" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="4" fill="rgba(255,255,255,0.85)">SUSTAINABLE DEVELOPMENT GOAL</text>
+  <text x="370" y="285" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#ffffff">Life on Land</text>
+  <line x1="370" y1="330" x2="1110" y2="330" stroke="rgba(255,255,255,0.4)" stroke-width="3"/>
+  <text x="370" y="415" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="bold" fill="#ffffff">Rooted</text>
+  <text x="370" y="490" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="bold" fill="rgba(255,255,255,0.92)">Quinta Alão Radical, Alenquer</text>
+  <text x="370" y="560" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="rgba(255,255,255,0.85)">Alenquer, Portugal</text>
+  <text x="1110" y="630" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="rgba(255,255,255,0.7)" text-anchor="end">AIESEC in Bern - Outgoing Exchange</text>
+</svg>
